@@ -9,3 +9,15 @@ Increasing difficulty
 Food survival system
 Pixel-art UI
 Audio system
+
+Controls
+
+WASD — move
+ESC — pause
+
+Built With
+Unity
+C#
+
+Download
+https://k1rsan.itch.io/desert-stranger-just-testing
